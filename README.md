@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Saad.
 
-<!--
-**saadm-shaik2027/saadm-shaik2027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a student preparing for University (2027) with a primary focus on **Computer Science** and **FinTech**. I am building a technical foundation at the intersection of high-performance software, financial systems, and hardware engineering.
 
-Here are some ideas to get you started:
+### 🔭 Current Focus
+- **Software Engineering:** Mastering core logic, algorithms, and data structures.
+- **FinTech & Data:** Exploring how code drives modern financial markets and analytics.
+- **Computer Engineering:** Understanding the hardware architecture that powers digital systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 Progress
+- 🛠️ Building a portfolio of verified technical projects.
+- 📖 Documenting my self-directed engineering roadmap.
+- 🏦 Analyzing the impact of AI and automation in finance.
+
+*“Solving complex problems at the intersection of finance and technology.”*
